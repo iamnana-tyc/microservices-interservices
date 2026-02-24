@@ -1,0 +1,79 @@
+# =====================
+# Operating System files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# IDE files
+# =====================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+*.classpath
+*.project
+*.settings/
+*.factorypath
+
+# =====================
+# Build files
+# =====================
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+
+# =====================
+# Logs
+# =====================
+*.log
+logs/
+*.log.*
+spring.log
+
+# =====================
+# Environment & secrets
+# =====================
+.env
+.env.*
+*.properties
+!application.properties.example
+!application.yml.example
+*.key
+*.pem
+
+# =====================
+# Temporary files
+# =====================
+*.tmp
+*.temp
+*.swp
+*~.nib
+
+# =====================
+# Docker files (optional)
+# =====================
+docker-compose.override.yml
+docker-compose.override.*.yml
+*.env
+
+# =====================
+# Misc
+# =====================
+*.bak
+*.backup
+*.orig
